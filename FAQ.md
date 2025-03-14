@@ -11,7 +11,7 @@ This mod has 2 hard dependencies, both of which must already be installed for th
 ***
 
 ### 2. How do I manually install the mod?
-This is not recommended, but if you really want to manually install the files simply extract the contents into your game folder: `.../MonsterHunterWilds/`
+This is not recommended, but if you really want to install manually you will have to extract the `reframework` folder (inside the `Achievement Progress Hunter` folder) into your Wilds install directory which should be something like: `...﻿/MonsterHunterWilds`
 
 There should be no file conflicts besides maybe some font files, which you can ignore since they should be the same file.
 

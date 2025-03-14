@@ -11,9 +11,16 @@ This mod has 2 hard dependencies, both of which must already be installed for th
 ***
 
 ### 2. How do I manually install the mod?
-This is not recommended, but if you really want to install manually you will have to extract the `reframework` folder (inside the `Achievement Progress Hunter` folder) into your Wilds install directory which should be something like: `...﻿/MonsterHunterWilds`
+This is not recommended, but if you really want to install manually you will have to:
+1. Open the downloaded mod (`.zip`) file.
+2. Go into the `Achievement Progress Tracker` folder inside the archive.
+![image](https://github.com/user-attachments/assets/a3812562-fd03-4ea1-b7f9-d707145ba36b)
+3. Select the `reframework` folder and extract into your Monster Hunter Wilds install directory.
+![image](https://github.com/user-attachments/assets/b1be6f3a-9f63-40f7-87cd-ad1c638360af)
+![image](https://github.com/user-attachments/assets/becc1624-7d9f-4b0b-acba-0153974d7574)
 
-There should be no file conflicts besides maybe some font files, which you can ignore since they should be the same file.
+
+There should be no file conflicts (unless you are updating this mod specifically, which in that case you can replace them all) besides maybe some font files, which you can ignore since they should be the same file.
 
 ***
 

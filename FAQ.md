@@ -15,7 +15,7 @@ This is not recommended, but if you really want to install manually you will hav
 1. Open the downloaded mod (`.zip`) file.
 2. Go into the `Achievement Progress Tracker` folder inside the archive.
 ![image](https://github.com/user-attachments/assets/a3812562-fd03-4ea1-b7f9-d707145ba36b)
-3. Select the `reframework` folder and extract into your Monster Hunter Wilds install directory.
+3. Click on and select the `reframework` folder (only this folder, not any of the other files) and extract into your Monster Hunter Wilds install directory.
 ![image](https://github.com/user-attachments/assets/b1be6f3a-9f63-40f7-87cd-ad1c638360af)
 ![image](https://github.com/user-attachments/assets/becc1624-7d9f-4b0b-acba-0153974d7574)
 

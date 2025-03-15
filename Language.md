@@ -2,19 +2,22 @@ As mentioned in the [FAQ](FAQ#9-can-i-change-the-text-or-translations), this mod
 
 **NOTE: Changing the language to one that uses a new font has the potential to crash the game sometimes. Once the font is actually loaded it should be fine to switch between. I've had it happen on the first switch or it never happening even after multiple switches.**
 
-As also mentioned in the FAQ, all of the included languages besides English were machine translated by Google Translate. You can find the full list of included languages below:
+The following languages have been translated by native speakers:
 - en-US (English - US)
 - de-DE (German)
+- fr-FR (French)
+- it-IT (Italian)
+- zh-CN (Chinese - Simplified)
+
+The rest of the included languages were machine translated by Google Translate, which you can find below:
 - el-GR (Greek)
 - es-MX (Spanish - Mexican)
-- fr-FR (French)
 - ja-JP (Japanese)
 - ko-KR (Korean)
 - pt-BR (Portuguese - Brazil)
 - ru-RU (Russian)
 - th-TH (Thai)
 - vi-VN (Vietnamese)
-- zh-CN (Chinese - Simplified)
 
 ***
 

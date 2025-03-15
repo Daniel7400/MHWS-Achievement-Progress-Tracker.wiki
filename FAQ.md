@@ -56,6 +56,7 @@ You can see the full tree of files that are included with the mod below.
  ┃     ┣ 📜en-US.json
  ┃     ┣ 📜es-MX.json
  ┃     ┣ 📜fr-FR.json
+ ┃     ┣ 📜it-IT.json
  ┃     ┣ 📜ja-JP.json
  ┃     ┣ 📜ko-KR.json
  ┃     ┣ 📜pt-BR.json

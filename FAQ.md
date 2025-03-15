@@ -118,4 +118,4 @@ Yes! There are a bunch of options in the REFramework UI mod menu that can change
 ***
 
 ### 9. Can I change the text or translations?
-Yes! This mod uses language resource files to load and display all the text in the menus and notifications. All languages other than English have been machine translated with Google Translate so it's very likely they not the best translations. See more on the [Language](Language) wiki page.
+Yes! This mod uses language resource files to load and display all the text in the menus and notifications. English was the default language for this mod but others whom are native speakers have translated it into their native languages, while the rest have been machine translated with Google Translate so they very likely they not the best translations. See more on the [Language](Language) wiki page.

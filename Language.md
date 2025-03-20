@@ -8,6 +8,7 @@ The following languages have been translated by native speakers:
 - fr-FR (French)
 - it-IT (Italian)
 - zh-CN (Chinese - Simplified)
+- zh-HK / zh-TW (Chinese - Traditional)
 - es-ES (Spanish - Spain)
 - ja-JP (Japanese)
 

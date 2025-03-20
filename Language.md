@@ -9,11 +9,11 @@ The following languages have been translated by native speakers:
 - it-IT (Italian)
 - zh-CN (Chinese - Simplified)
 - es-ES (Spanish - Spain)
+- ja-JP (Japanese)
 
 The rest of the included languages were machine translated by Google Translate, which you can find below:
 - el-GR (Greek)
 - es-MX (Spanish - Mexican)
-- ja-JP (Japanese)
 - ko-KR (Korean)
 - pt-BR (Portuguese - Brazil)
 - ru-RU (Russian)

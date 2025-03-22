@@ -41,16 +41,17 @@ Because of the way the language files are stored, and their format, they can be 
 5. If you do **NOT** have the game running then just launch the game and wait for REFramework to initialize, then skip to step 7.
 6. Otherwise, if you **DO** have the game running already then open the REFramework UI (default is pressing "Insert") and expand the **ScriptRunner** section and press the **Reset scripts** button.
 
-![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
+![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
+
 
 7. Expand the **Script Generated UI** section in the REFramework UI, then expand the **Achievement Progress Tracker** section, then **Settings**, and finally **Language**. Once the dropdown is shown select the language file you modified.
 
-![image](https://github.com/Daniel7400/MHR-Achievement-Progress-Tracker/assets/8680338/2a1c5cad-2002-4545-afe1-76ce24582b78)
+![image](https://github.com/user-attachments/assets/62ec52e8-0a11-4080-937c-3e67ffd3f6c5)
 
 
 8. The language should change and the text should update accordingly. Verify your new/updated text shows as you expect.
 
-![image](https://github.com/Daniel7400/MHR-Achievement-Progress-Tracker/assets/8680338/60e14ee7-161a-4b2b-a430-4d9eef18809f)
+![image](https://github.com/user-attachments/assets/ceff1886-db8c-49f2-86a9-c4dd2ef8f61c)
 
 ***
 
@@ -135,9 +136,10 @@ Since different languages require different characters to show and font files ca
 3. Read the included **README.txt** to find out more info on the included font files. But more than likely you can just go into the **static** folder that was extracted and use the **NotoSans(something)-Bold.tff**. Where the (something) will likely be 2 characters to designate what language the font is for.
 
 - Ex.) If you downloaded the Japanese font, you would want likely want to use the **NotoSansJP-Bold.tff**
-4. Copy/move the selected font file you want to use and place it in the fonts folder: `...MonsterHunterRise/reframework/fonts`
+4. Copy/move the selected font file you want to use and place it in the fonts folder: `...MonsterHunterWilds/reframework/fonts`
 
-![image](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/6c4ca597-be11-4073-abe6-f1ad3562fa73)
+![image](https://github.com/user-attachments/assets/d96b6389-cb50-4240-b3a1-f4de25a26228)
+
 
 5. Now you should be able to reference the font in your language file!
 

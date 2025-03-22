@@ -54,6 +54,7 @@ You can see the full tree of files that are included with the mod below.
  ┃     ┣ 📜de-DE.json
  ┃     ┣ 📜el-GR.json
  ┃     ┣ 📜en-US.json
+ ┃     ┣ 📜es-ES.json
  ┃     ┣ 📜es-MX.json
  ┃     ┣ 📜fr-FR.json
  ┃     ┣ 📜it-IT.json
@@ -63,7 +64,9 @@ You can see the full tree of files that are included with the mod below.
  ┃     ┣ 📜ru-RU.json
  ┃     ┣ 📜th-TH.json
  ┃     ┣ 📜vi-VN.json
- ┃     ┗ 📜zh-CN.json
+ ┃     ┣ 📜zh-CN.json
+ ┃     ┣ 📜zh-HK.json
+ ┃     ┗ 📜zh-TW.json
  ┣📂fonts
  ┃ ┣ 📜NotoSans-Bold.otf
  ┃ ┣ 📜NotoSansKR-Bold.otf
@@ -73,19 +76,23 @@ You can see the full tree of files that are included with the mod below.
  ┗📂images
    ┗📂Achievement_Progress_Tracker
      ┣🖼️0f18f43711c4e9da3613d86de9db805bf9441f58.jpg
+     ┣🖼️1e9e0612ec6b1e5d5bc155a30c99cb6a578cef5e.jpg
      ┣🖼️2cdfdb7492d15bcc0918d1cee247e95e7a9273b0.jpg
      ┣🖼️6ea636fdce68821645862756f6917bd3099a7233.jpg
      ┣🖼️10fdc7f671bae8b203d76d728d2ce2d0506fd4cf.jpg
      ┣🖼️19a29baf3cc204ecbba1b03bbd417fc095a8121e.jpg
      ┣🖼️86dac2d987165a8815edaaefecd00edb053bf973.jpg
+     ┣🖼️4892108fcf89dec2e32ab155629ab1621c7ecc0d.jpg
      ┣🖼️b7056102c53d59596a8797081cc7c31a39304d51.jpg
      ┣🖼️ba000c3c6d49e99493bc49a64478bd53c043743c.jpg
      ┣🖼️bbf15074c8d8d6e21cab3ccbebb62fc43f33b50f.jpg
      ┣🖼️bce9d2d9ec6ab11405634a04ecd0d2a0f6147466.jpg
+     ┣🖼️c3b6b63d98ed79d376c8533a090477e763674c56.jpg
      ┣🖼️c22a0cec096d9a007161db3b3ecd5bc06600b1c6.jpg
      ┣🖼️c3823eeb0df771379c01db04da7bec6fb01af7a7.jpg
      ┣🖼️cd4e28ed9ae42fe93d2e30c7fac88f6fd85c61f6.jpg
      ┣🖼️e2a8d70bfd30df982e7766eb39f3e3d2032a9679.jpg
+     ┣🖼️e7da4f45efb6e089c2c4da9219d2029c16fa9fd2.jpg
      ┣🖼️ee560f5141c63b678c2a817e950bc9d453228d90.jpg
      ┗🖼️fedb517d9fc971e72138b220de9df59e049e63b6.jpg
 ```

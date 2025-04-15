@@ -8,10 +8,25 @@ The following languages have been translated by native speakers:
 - fr-FR (French)
 - it-IT (Italian)
 - zh-CN (Chinese - Simplified)
-- zh-HK / zh-TW (Chinese - Traditional)
 - es-ES (Spanish - Spain)
-- ja-JP (Japanese)
 - ko-KR (Korean)
+<br><br>
+
+The following languages were translated by native speakers but had text added later that has not been properly translated:
+- zh-HK / zh-TW (Chinese - Traditional)
+- ja-JP (Japanese)
+
+For these languages above, these translations below are the ones **NOT** natively translated (in English for consistency):
+```
+"show_images": "Show Achievement Images",
+"display_progress_as_percentage": "Display Progress as Percentage",
+"center_align_text": "Center Align Tracker Text"
+"tiny": "Tiny",
+"base_game": "Base Game"
+"completed": "- COMPLETED"
+```
+You can refer to the following commit for more info if needed: https://github.com/Daniel7400/MHWS-Achievement-Progress-Tracker/commit/563393ecd71c2d0bae3339023de748cc4eb62598#diff-d95b23ce1f5cbe5082437644539593f621a2a55f3b71bff8b3fccb3cb868312b
+<br><br>
 
 The rest of the included languages were machine translated by Google Translate, which you can find below:
 - el-GR (Greek)

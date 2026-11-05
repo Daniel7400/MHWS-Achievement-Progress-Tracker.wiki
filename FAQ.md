@@ -40,7 +40,33 @@ You can see the full tree of files that are included with the mod below.
  ┃   ┣📜tracking_manager.lua
  ┃   ┣📜ui_manager.lua
  ┃   ┣📂classes
- ┃   ┃ ┗📜achievement_tracker.lua
+ ┃   ┃ ┣📜achievement_tracker.lua
+ ┃   ┃ ┣📜managed_instances.lua
+ ┃   ┃ ┣📂config
+ ┃   ┃ ┃ ┣📜achievement_tracking_config.lua
+ ┃   ┃ ┃ ┣📜config_data.lua
+ ┃   ┃ ┃ ┣📜display_color_config.lua
+ ┃   ┃ ┃ ┗📜display_config.lua
+ ┃   ┃ ┗📂language
+ ┃   ┃   ┣📜achievement_detail_language.lua
+ ┃   ┃   ┣📜achievement_language.lua
+ ┃   ┃   ┣📜language_data.lua
+ ┃   ┃   ┣📜modal_language.lua
+ ┃   ┃   ┣📜tracker_language.lua
+ ┃   ┃   ┣📜ui_button_language.lua
+ ┃   ┃   ┣📜ui_checkbox_language.lua
+ ┃   ┃   ┣📜ui_color_picker_language.lua
+ ┃   ┃   ┣📜ui_combo_box_language.lua
+ ┃   ┃   ┣📜ui_dropdown_language.lua
+ ┃   ┃   ┣📜ui_dropdown_size_language.lua
+ ┃   ┃   ┣📜ui_header_language.lua
+ ┃   ┃   ┣📜ui_language.lua
+ ┃   ┃   ┣📜ui_misc_language.lua
+ ┃   ┃   ┣📜ui_selector_language.lua
+ ┃   ┃   ┣📜ui_slider_language.lua
+ ┃   ┃   ┗📜ui_tooltip_language.lua
+ ┃   ┣📂enums
+ ┃   ┃ ┗📜resource_type.lua
  ┃   ┗📂extensions
  ┃     ┣📜d2d_extensions.lua
  ┃     ┣📜imgui_extensions.lua
